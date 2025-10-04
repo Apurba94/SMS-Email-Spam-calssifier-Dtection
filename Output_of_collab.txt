@@ -1,0 +1,242 @@
+📈 DATASET INFO:
+Total messages: 5572
+Spam messages: 747
+Ham messages: 4825
+
+
+📊 MESSAGE LENGTH STATISTICS:
+Average spam message length: 138.67 characters
+Average ham message length: 71.48 characters
+Average spam word count: 23.91 words
+Average ham word count: 14.31 words
+
+🛠️ PREPROCESSING TEXT DATA...
+✅ TEXT CLEANING COMPLETED!
+
+Sample of cleaned messages:
+Original: Go until jurong point, crazy.. Available only in bugis n great world la e buffet... Cine there got amore wat...
+Cleaned: go until jurong point crazy available only in bugis n great world la e buffet cine there got amore wat
+
+🔧 CREATING FEATURES...
+Features shape: (5572,)
+Target shape: (5572,)
+
+📊 CREATING TF-IDF FEATURES...
+TF-IDF features shape: (5572, 5000)
+📊 CREATING BAG OF WORDS FEATURES...
+Bag of Words features shape: (5572, 5000)
+
+📂 SPLITTING DATA INTO TRAIN/TEST SETS...
+Training set size: 3900
+Testing set size: 1672
+Training features shape: (3900, 5000)
+Testing features shape: (1672, 5000)
+
+🤖 TRAINING MACHINE LEARNING MODELS...
+
+🚀 TRAINING Naive Bayes...
+✅ Naive Bayes trained with accuracy: 0.9725
+
+🚀 TRAINING Logistic Regression...
+✅ Logistic Regression trained with accuracy: 0.9539
+
+🚀 TRAINING Random Forest...
+✅ Random Forest trained with accuracy: 0.9779
+
+📊 EVALUATING MODEL PERFORMANCE...
+
+
+📈 DETAILED PERFORMANCE METRICS:
+
+==================================================
+📋 NAIVE BAYES - DETAILED REPORT
+==================================================
+Classification Report:
+              precision    recall  f1-score   support
+
+         Ham       0.97      1.00      0.98      1448
+        Spam       1.00      0.79      0.89       224
+
+    accuracy                           0.97      1672
+   macro avg       0.98      0.90      0.93      1672
+weighted avg       0.97      0.97      0.97      1672
+
+True Negatives (Ham correctly identified): 1448
+False Positives (Ham misclassified as Spam): 0
+False Negatives (Spam misclassified as Ham): 46
+True Positives (Spam correctly identified): 178
+Precision: 1.0000
+Recall: 0.7946
+F1-Score: 0.8856
+
+==================================================
+📋 LOGISTIC REGRESSION - DETAILED REPORT
+==================================================
+Classification Report:
+              precision    recall  f1-score   support
+
+         Ham       0.95      1.00      0.97      1448
+        Spam       1.00      0.66      0.79       224
+
+    accuracy                           0.95      1672
+   macro avg       0.97      0.83      0.88      1672
+weighted avg       0.96      0.95      0.95      1672
+
+True Negatives (Ham correctly identified): 1448
+False Positives (Ham misclassified as Spam): 0
+False Negatives (Spam misclassified as Ham): 77
+True Positives (Spam correctly identified): 147
+Precision: 1.0000
+Recall: 0.6562
+F1-Score: 0.7925
+
+==================================================
+📋 RANDOM FOREST - DETAILED REPORT
+==================================================
+Classification Report:
+              precision    recall  f1-score   support
+
+         Ham       0.98      1.00      0.99      1448
+        Spam       1.00      0.83      0.91       224
+
+    accuracy                           0.98      1672
+   macro avg       0.99      0.92      0.95      1672
+weighted avg       0.98      0.98      0.98      1672
+
+True Negatives (Ham correctly identified): 1448
+False Positives (Ham misclassified as Spam): 0
+False Negatives (Spam misclassified as Ham): 37
+True Positives (Spam correctly identified): 187
+Precision: 1.0000
+Recall: 0.8348
+F1-Score: 0.9100
+
+🔍 COMPARATIVE ANALYSIS OF ALGORITHMS
+
+📊 COMPARISON TABLE:
+          Algorithm  Accuracy  Precision   Recall  F1-Score Training Time
+        Naive Bayes  0.972488        1.0 0.794643  0.885572          Fast
+Logistic Regression  0.953947        1.0 0.656250  0.792453        Medium
+      Random Forest  0.977871        1.0 0.834821  0.909976        Medium
+
+
+🎯 REAL-TIME PREDICTION SYSTEM
+🧪 TESTING WITH SAMPLE MESSAGES:
+================================================================================
+
+Test 1:
+Message: 'Congratulations! You've won a $1000 Walmart gift card. Click here to claim your prize now!'
+Prediction: SPAM 🚨
+Confidence: 89.07%
+Spam Probability: 89.07%
+Ham Probability: 10.93%
+--------------------------------------------------
+
+Test 2:
+Message: 'Hey, are we still meeting for lunch tomorrow at 12?'
+Prediction: HAM ✅
+Confidence: 96.00%
+Spam Probability: 4.00%
+Ham Probability: 96.00%
+--------------------------------------------------
+
+Test 3:
+Message: 'URGENT: Your bank account needs verification. Please update your information immediately to avoid suspension.'
+Prediction: HAM ✅
+Confidence: 55.51%
+Spam Probability: 44.49%
+Ham Probability: 55.51%
+--------------------------------------------------
+
+Test 4:
+Message: 'OK, see you at the office at 9 AM tomorrow. Don't forget the reports.'
+Prediction: HAM ✅
+Confidence: 96.00%
+Spam Probability: 4.00%
+Ham Probability: 96.00%
+--------------------------------------------------
+
+Test 5:
+Message: 'FREE entry into our £500 weekly draw. Just reply WIN to claim your prize!'
+Prediction: SPAM 🚨
+Confidence: 86.00%
+Spam Probability: 86.00%
+Ham Probability: 14.00%
+--------------------------------------------------
+
+Test 6:
+Message: 'Mom, I'll be home late tonight. Don't wait for dinner.'
+Prediction: HAM ✅
+Confidence: 100.00%
+Spam Probability: 0.00%
+Ham Probability: 100.00%
+--------------------------------------------------
+
+Test 7:
+Message: 'You've been selected for a special offer! Get your new iPhone for free. Reply NOW!'
+Prediction: HAM ✅
+Confidence: 51.00%
+Spam Probability: 49.00%
+Ham Probability: 51.00%
+--------------------------------------------------
+
+Test 8:
+Message: 'Meeting rescheduled to 3 PM. Please confirm you can attend.'
+Prediction: HAM ✅
+Confidence: 99.70%
+Spam Probability: 0.30%
+Ham Probability: 99.70%
+--------------------------------------------------
+
+Test 9:
+Message: 'Your package has been delivered. Track your delivery at our website.'
+Prediction: HAM ✅
+Confidence: 72.85%
+Spam Probability: 27.15%
+Ham Probability: 72.85%
+--------------------------------------------------
+
+Test 10:
+Message: 'You have won a lottery! Claim your $5000 prize by calling this number.'
+Prediction: SPAM 🚨
+Confidence: 90.10%
+Spam Probability: 90.10%
+Ham Probability: 9.90%
+--------------------------------------------------
+
+☁️ GENERATING WORD CLOUDS...
+
+
+💾 SAVING MODELS AND VECTORIZER...
+✅ Models saved successfully!
+Best model: Random Forest
+Best model accuracy: 0.9779
+
+======================================================================
+🎉 PROJECT SUMMARY & RESULTS
+======================================================================
+
+📊 DATASET SUMMARY:
+   - Total messages: 5,572
+   - Spam messages: 747 (13.4%)
+   - Ham messages: 4,825 (86.6%)
+
+🤖 MODEL PERFORMANCE SUMMARY:
+   - Naive Bayes: 0.9725 accuracy
+   - Logistic Regression: 0.9539 accuracy
+   - Random Forest: 0.9779 accuracy
+
+🏆 BEST PERFORMING MODEL:
+   - Algorithm: Random Forest
+   - Accuracy: 0.9779
+
+🔮 KEY INSIGHTS:
+   - Naive Bayes: Fast training, good for text classification
+   - Logistic Regression: Great balance of performance and interpretability
+   - Random Forest: Robust but slower, good for complex patterns
+
+🚀 NEXT STEPS:
+   - Try deep learning models (LSTM, Transformers)
+   - Experiment with different feature extraction methods
+   - Deploy as a web application
+   - Add more sophisticated text preprocessing
